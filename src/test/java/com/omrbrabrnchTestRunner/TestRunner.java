@@ -55,7 +55,12 @@ import com.omrbranch.Utility.BaseClass;
 
 	    logger.info("JVM report generated successfully at: {}", jsonReportPath);
 	  }
+	  public void test() {
+		  
+	  }
 	}
+	
+	
 
 	
 
