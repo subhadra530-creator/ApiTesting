@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+
+<script src="js/jquery.min.js"></script>
+<script src="js/jquery.tablesorter.min.js"></script>
+<script src="js/Chart.min.js"></script>
+<script src="js/moment.min.js"></script>
+<script src="js/bootstrap.min.js"></script>
+
+<link rel="stylesheet" href="css/bootstrap.min.css" type="text/css"/>
+<link rel="stylesheet" href="css/cucumber.css" type="text/css"/>
+<link rel="stylesheet" href="css/font-awesome.min.css"/>
+<link rel="shortcut icon" href="images/favicon.png"/>
+
+<script>
+$(document).ready(function() {
+    // this will tell tablesorter to try looking for the data-value attribute
+    // if present, it'll sort by that instead
+    // otherwise, it'll sort by the text content of the table cell
+    $("#tablesorter").tablesorter({
+        textAttribute: 'data-value',
+        // ignores the first row of the header, the 'scenario', 'steps', since
+        // sorting those doesn't make sense
+        selectorHeaders: '> thead tr:not(.dont-sort) th',
+        // use a stable sort
+        sortStable: true
+    });
+});
+</script>
+
+
+
+
+
+
+
+
+
+
+
+<title>Cucumber Reports  - Steps Overview</title>
+
+</head>
+<body>
+
+<nav class="navbar navbar-default navbar-fixed-top" id="navigation">
+  <div class="container-fluid">
+    <div class="collapse navbar-collapse">
+      <p class="navbar-text navbar-left">Cucumber Report</p>
+      <ul class="nav navbar-nav navbar-right">
+        <li role="presentation" ><a href="overview-features.html">Features</a></li>
+        <li role="presentation" ><a href="overview-tags.html">Tags</a></li>
+        <li role="presentation"     class="active" ><a href="overview-steps.html">Steps</a></li>
+        <li role="presentation" ><a href="overview-failures.html">Failures</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+<div class="container-fluid">
+  <div class="col-md-5 col-md-offset-1">
+
+<table class="table table-bordered" id="build-info">
+  <thead>
+    <tr>
+      <th>Project</th>
+      <th>Date</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr class="info">
+      <td>OMR Branch API Automation</td>
+      <td>27 Jan 2026, 20:36</td>
+    </tr>
+  </tbody>
+</table>
+
+  </div>
+  <div class="col-md-3 col-md-offset-2">
+  </div>
+</div>
+
+
+<div id="report-lead" class="container-fluid">
+  <div class="col-md-10 col-md-offset-1">
+    <h2>Steps Statistics</h2>
+      <p>The following graph shows step statistics for this build. Below list is based on results.
+ step does not provide information about result then is not listed below.
+ Additionally @Before and @After are not counted because they are part of the scenarios, not steps.</p>
+  </div>
+</div>
+
+<div class="container-fluid" id="report">
+  <div class="row">
+    <div class="col-md-10 col-md-offset-1">
+      <table id="tablesorter" class="stats-table table-hover">
+
+        <thead>
+          <tr class="header">
+            <th>Implementation</th>
+            <th>Occurrences</th>
+            <th>Average duration</th>
+            <th>Max duration</th>
+            <th>Total durations</th>
+            <th>Ratio</th>
+          </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+              <td class="location">com.omrbranch.Stepdefinition.CommonStep.userShouldVerifyTheStatusCodeIs(int)</td>
+              <td>6</td>
+              <td class="duration" data-value="1800933">0.001</td>
+              <td class="duration" data-value="1800933">0.004</td>
+              <td class="duration" data-value="10805600">0.010</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.omrbranch.Stepdefinition.TC001_LoginStep.userAddsBasicAuthenticationForLogin()</td>
+              <td>2</td>
+              <td class="duration" data-value="85121750">0.085</td>
+              <td class="duration" data-value="85121750">0.168</td>
+              <td class="duration" data-value="170243500">0.170</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.omrbranch.Stepdefinition.TC001_LoginStep.userAddsRequiredLoginHeaders()</td>
+              <td>2</td>
+              <td class="duration" data-value="164861650">0.164</td>
+              <td class="duration" data-value="164861650">0.323</td>
+              <td class="duration" data-value="329723300">0.329</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.omrbranch.Stepdefinition.TC001_LoginStep.userSendsRequestToTheLoginEndpoint(java.lang.String)</td>
+              <td>2</td>
+              <td class="duration" data-value="3773620400">3.773</td>
+              <td class="duration" data-value="3773620400">5.571</td>
+              <td class="duration" data-value="7547240800">7.547</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.omrbranch.Stepdefinition.TC001_LoginStep.userShouldVerifyTheLoginResponseBodyContainsFirstNameAndSaveTheLogtoken(java.lang.String)</td>
+              <td>2</td>
+              <td class="duration" data-value="108114550">0.108</td>
+              <td class="duration" data-value="108114550">0.205</td>
+              <td class="duration" data-value="216229100">0.216</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.omrbranch.Stepdefinition.TC004_AddFavouritesStep.userSavesTheCategoryIDForMainCategoryAndSubcategory(java.lang.String,java.lang.String)</td>
+              <td>1</td>
+              <td class="duration" data-value="9995300">0.009</td>
+              <td class="duration" data-value="9995300">0.009</td>
+              <td class="duration" data-value="9995300">0.009</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.omrbranch.Stepdefinition.TC004_AddFavouritesStep.userSavesTheVariantIDOfProduct(java.lang.String)</td>
+              <td>1</td>
+              <td class="duration" data-value="24287900">0.024</td>
+              <td class="duration" data-value="24287900">0.024</td>
+              <td class="duration" data-value="24287900">0.024</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.omrbranch.Stepdefinition.TC004_AddFavouritesStep.userSendsRequestToTheCategoryListEndpoint(java.lang.String)</td>
+              <td>1</td>
+              <td class="duration" data-value="1101882800">1.101</td>
+              <td class="duration" data-value="1101882800">1.101</td>
+              <td class="duration" data-value="1101882800">1.101</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.omrbranch.Stepdefinition.TC004_AddFavouritesStep.userSendsRequestToTheProductListEndpoint(java.lang.String)</td>
+              <td>1</td>
+              <td class="duration" data-value="2389316700">2.389</td>
+              <td class="duration" data-value="2389316700">2.389</td>
+              <td class="duration" data-value="2389316700">2.389</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.omrbranch.Stepdefinition.TC004_AddFavouritesStep.userSetsHeadersForCategoryList()</td>
+              <td>1</td>
+              <td class="duration" data-value="7292800">0.007</td>
+              <td class="duration" data-value="7292800">0.007</td>
+              <td class="duration" data-value="7292800">0.007</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.omrbranch.Stepdefinition.TC004_AddFavouritesStep.userSetsHeadersForProductList()</td>
+              <td>1</td>
+              <td class="duration" data-value="7001100">0.007</td>
+              <td class="duration" data-value="7001100">0.007</td>
+              <td class="duration" data-value="7001100">0.007</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.omrbranch.Stepdefinition.TC004_AddFavouritesStep.userSetsRequestBodyWithSavedCategoryIDAndPageNumber(java.lang.String)</td>
+              <td>1</td>
+              <td class="duration" data-value="88888900">0.088</td>
+              <td class="duration" data-value="88888900">0.088</td>
+              <td class="duration" data-value="88888900">0.088</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.omrbranch.Stepdefinition.TC004_AddFavouritesStep.userShouldVerifyTheCategoryResponseMessageIs(java.lang.String)</td>
+              <td>1</td>
+              <td class="duration" data-value="33996700">0.033</td>
+              <td class="duration" data-value="33996700">0.033</td>
+              <td class="duration" data-value="33996700">0.033</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.omrbranch.Stepdefinition.TC004_AddFavouritesStep.userShouldVerifyTheProductResponseMessageIs(java.lang.String)</td>
+              <td>1</td>
+              <td class="duration" data-value="39184600">0.039</td>
+              <td class="duration" data-value="39184600">0.039</td>
+              <td class="duration" data-value="39184600">0.039</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.omrbranch.Stepdefinition.TC004_AddFavouritesStep.userShouldVerifyTheSpecificationIs(java.lang.String)</td>
+              <td>1</td>
+              <td class="duration" data-value="12999900">0.012</td>
+              <td class="duration" data-value="12999900">0.012</td>
+              <td class="duration" data-value="12999900">0.012</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.omrbranch.Stepdefinition.TC004_AddFavouritesStep.user_sends_request_to_the_get_favourites_endpoint(java.lang.String)</td>
+              <td>1</td>
+              <td class="duration" data-value="24508985300">24.508</td>
+              <td class="duration" data-value="24508985300">24.508</td>
+              <td class="duration" data-value="24508985300">24.508</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.omrbranch.Stepdefinition.TC004_AddFavouritesStep.user_sends_request_to_the_manage_favourites_endpoint(java.lang.String)</td>
+              <td>1</td>
+              <td class="duration" data-value="2106878200">2.106</td>
+              <td class="duration" data-value="2106878200">2.106</td>
+              <td class="duration" data-value="2106878200">2.106</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.omrbranch.Stepdefinition.TC004_AddFavouritesStep.user_sets_bearer_authorization_using_the_saved_logtoken_for_favourites()</td>
+              <td>2</td>
+              <td class="duration" data-value="5999600">0.005</td>
+              <td class="duration" data-value="5999600">0.007</td>
+              <td class="duration" data-value="11999200">0.011</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.omrbranch.Stepdefinition.TC004_AddFavouritesStep.user_sets_request_body_with_saved_variant_id_to_add_to_favourites()</td>
+              <td>1</td>
+              <td class="duration" data-value="8008300">0.008</td>
+              <td class="duration" data-value="8008300">0.008</td>
+              <td class="duration" data-value="8008300">0.008</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.omrbranch.Stepdefinition.TC004_AddFavouritesStep.user_should_verify_the_favourites_list_response_message_is(java.lang.String)</td>
+              <td>1</td>
+              <td class="duration" data-value="23995500">0.023</td>
+              <td class="duration" data-value="23995500">0.023</td>
+              <td class="duration" data-value="23995500">0.023</td>
+              <td class="failed">0.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.omrbranch.Stepdefinition.TC004_AddFavouritesStep.user_should_verify_the_favourites_response_message_is(java.lang.String)</td>
+              <td>1</td>
+              <td class="duration" data-value="57734700">0.057</td>
+              <td class="duration" data-value="57734700">0.057</td>
+              <td class="duration" data-value="57734700">0.057</td>
+              <td class="failed">0.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.omrbranch.Stepdefinition.TC005_RemoveFavouritesStep.user_sends_request_to_the_get_favourites_endpoint(java.lang.String)</td>
+              <td>1</td>
+              <td class="duration" data-value="19850172600">19.850</td>
+              <td class="duration" data-value="19850172600">19.850</td>
+              <td class="duration" data-value="19850172600">19.850</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.omrbranch.Stepdefinition.TC005_RemoveFavouritesStep.user_sends_request_to_the_manage_favourites_endpoint(java.lang.String)</td>
+              <td>1</td>
+              <td class="duration" data-value="3565758100">3.565</td>
+              <td class="duration" data-value="3565758100">3.565</td>
+              <td class="duration" data-value="3565758100">3.565</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.omrbranch.Stepdefinition.TC005_RemoveFavouritesStep.user_sets_bearer_authorization_for_managing_favourites()</td>
+              <td>1</td>
+              <td class="duration" data-value="3000500">0.003</td>
+              <td class="duration" data-value="3000500">0.003</td>
+              <td class="duration" data-value="3000500">0.003</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.omrbranch.Stepdefinition.TC005_RemoveFavouritesStep.user_sets_bearer_authorization_for_retrieving_favourites()</td>
+              <td>1</td>
+              <td class="duration" data-value="1998500">0.001</td>
+              <td class="duration" data-value="1998500">0.001</td>
+              <td class="duration" data-value="1998500">0.001</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.omrbranch.Stepdefinition.TC005_RemoveFavouritesStep.user_sets_request_body_with_saved_variant_id_to_remove_from_favourites()</td>
+              <td>1</td>
+              <td class="duration" data-value="2001100">0.002</td>
+              <td class="duration" data-value="2001100">0.002</td>
+              <td class="duration" data-value="2001100">0.002</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.omrbranch.Stepdefinition.TC005_RemoveFavouritesStep.verify_the_favourites_list_response_message_is(java.lang.String)</td>
+              <td>1</td>
+              <td class="duration" data-value="17002100">0.017</td>
+              <td class="duration" data-value="17002100">0.017</td>
+              <td class="duration" data-value="17002100">0.017</td>
+              <td class="failed">0.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.omrbranch.Stepdefinition.TC005_RemoveFavouritesStep.verify_the_remove_product_response_message_is(java.lang.String)</td>
+              <td>1</td>
+              <td class="duration" data-value="18305900">0.018</td>
+              <td class="duration" data-value="18305900">0.018</td>
+              <td class="duration" data-value="18305900">0.018</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.omrbranch.Stepdefinition.TC005_RemoveFavouritesStep.verify_the_response_status_code_is(int)</td>
+              <td>2</td>
+              <td class="duration" data-value="502850">0.000</td>
+              <td class="duration" data-value="502850">0.001</td>
+              <td class="duration" data-value="1005700">0.001</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.omrbranch.hooks.HooksClass.afterScenario(io.cucumber.java.Scenario)</td>
+              <td>8</td>
+              <td class="duration" data-value="750137">0.000</td>
+              <td class="duration" data-value="750137">0.001</td>
+              <td class="duration" data-value="6001100">0.006</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.omrbranch.hooks.HooksClass.beforeScenario(io.cucumber.java.Scenario)</td>
+              <td>8</td>
+              <td class="duration" data-value="108351400">0.108</td>
+              <td class="duration" data-value="108351400">0.857</td>
+              <td class="duration" data-value="866811200">0.866</td>
+              <td class="passed">100.00%</td>
+            </tr>
+        </tbody>
+
+        <tfoot class="total">
+          <tr>
+            <td>31</td>
+            <td>56</td>
+            <td class="duration">1.125</td>
+            <td class="duration">24.508</td>
+            <td class="duration">1:3.038</td>
+            <td>Totals</td>
+          </tr>
+        </tfoot>
+
+      </table>
+    </div>
+  </div>
+</div>
+
+
+<nav class="navbar navbar-default" id="footer">
+  <div class="container-fluid">
+    <p class="navbar-text navbar-right">
+        <small>generate Cucumber HTML reports via:&nbsp;</small>
+        <a class="navbar-link" href="https://github.com/jenkinsci/cucumber-reports-plugin">Jenkins Plugin</a> |
+        <a class="navbar-link" href="https://github.com/damianszczepanik/cucumber-reporting">Standalone</a> |
+        <a class="navbar-link" href="https://github.com/damianszczepanik/cucumber-sandwich">Sandwich</a> |
+        <a class="navbar-link" href="https://github.com/damianszczepanik/maven-cucumber-reporting">Maven</a>
+        &nbsp;&nbsp;
+    </p>
+  </div>
+</nav>
+
+</body>
+</html>
